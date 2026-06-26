@@ -372,6 +372,43 @@ a.work-item__shot:hover img { transform: scale(1.03); }
   font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase;
 }
 
+/* ============================================================
+   Open source
+   ============================================================ */
+.oss-lede { margin: -32px 0 56px; max-width: 52ch; color: var(--slate); font-size: 1.06rem; }
+.oss-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 5vw, 72px); }
+.oss-group__h {
+  font-family: var(--font-display); font-weight: 500;
+  font-size: 0.76rem; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--slate); margin: 0 0 4px;
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  padding-bottom: 14px; border-bottom: 2px solid var(--amber);
+}
+.oss-group__all {
+  font-family: var(--font-display); font-weight: 500; font-size: 0.7rem;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--amber);
+  text-decoration: none; white-space: nowrap; transition: color 0.2s var(--ease);
+}
+.oss-group__all:hover { color: var(--amber-deep); }
+.oss-list { list-style: none; margin: 0; padding: 0; }
+.oss-item { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.oss-item__name {
+  font-family: var(--font-display); font-weight: 500; font-size: 0.98rem;
+  color: var(--ink); text-decoration: none; letter-spacing: -0.01em;
+  display: inline-block; transition: color 0.2s var(--ease);
+}
+.oss-item__name:hover { color: var(--amber); }
+.oss-item__desc { margin: 6px 0 0; color: var(--slate); font-size: 0.98rem; line-height: 1.55; max-width: 42ch; }
+
+.oss-upstream {
+  margin: 40px 0 0; padding-top: 24px; border-top: 1px solid var(--rule);
+  font-family: var(--font-display); font-size: 0.85rem; color: var(--slate); line-height: 1.8;
+}
+.oss-upstream__label {
+  color: var(--amber); margin-right: 12px;
+  font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase;
+}
+
 /* CTA */
 .cta { padding-block: clamp(80px, 12vw, 150px); }
 .cta__inner { max-width: 760px; }
@@ -413,6 +450,7 @@ a.work-item__shot:hover img { transform: scale(1.03); }
   .process, .capabilities { grid-template-columns: repeat(2, 1fr); }
   .outcomes { grid-template-columns: 1fr; gap: 28px; }
   .work-item { grid-template-columns: 1fr; align-items: start; }
+  .oss-grid { grid-template-columns: 1fr; gap: 44px; }
 }
 @media (max-width: 620px) {
   .nav { gap: 10px; }

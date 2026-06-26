@@ -306,17 +306,33 @@ a { color: inherit; }
 .work-list { border-top: 1px solid var(--rule); margin-top: 8px; }
 .work-item {
   display: grid;
-  grid-template-columns: 230px 1fr;
-  gap: clamp(28px, 5vw, 56px);
-  align-items: start;
-  padding: clamp(28px, 4vw, 44px) 0;
+  grid-template-columns: minmax(0, 360px) 1fr;
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+  padding: clamp(30px, 4vw, 46px) 0;
   border-bottom: 1px solid var(--rule);
 }
-.work-item__rail { display: flex; flex-direction: column; gap: 12px; }
+.work-item__shot {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--chip);
+  box-shadow: 0 16px 34px -26px rgba(15, 20, 22, 0.55);
+}
+.work-item__shot img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform 0.5s var(--ease);
+}
+a.work-item__shot:hover img { transform: scale(1.03); }
+.work-item__meta {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px;
+  margin: 0 0 10px;
+}
 .work-item__domain {
   font-family: var(--font-display); font-weight: 500; font-size: 0.98rem;
   color: var(--ink); text-decoration: none; letter-spacing: -0.01em;
-  width: fit-content;
   transition: color 0.2s var(--ease);
 }
 .work-item__domain:hover { color: var(--amber); }
@@ -396,6 +412,7 @@ a { color: inherit; }
   .hero__graph { order: 2; }
   .process, .capabilities { grid-template-columns: repeat(2, 1fr); }
   .outcomes { grid-template-columns: 1fr; gap: 28px; }
+  .work-item { grid-template-columns: 1fr; align-items: start; }
 }
 @media (max-width: 620px) {
   .nav { gap: 10px; }
@@ -403,8 +420,7 @@ a { color: inherit; }
   .nav__cta { margin-left: auto; padding: 9px 13px; font-size: 0.78rem; }
   .process, .capabilities { grid-template-columns: 1fr; }
   .mess-list__item { grid-template-columns: 44px 1fr; gap: 14px; }
-  .work-item { grid-template-columns: 1fr; gap: 14px; }
-  .work-item__rail { flex-direction: row; align-items: baseline; gap: 16px; }
+  .work-item { grid-template-columns: 1fr; gap: 16px; }
 }
 
 /* ============================================================

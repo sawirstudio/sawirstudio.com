@@ -20,6 +20,7 @@ python3 -m http.server 8000
 - `index.html` — the page and all copy
 - `styles.css` — design tokens + all styling
 - `main.js` — the hero node-graph signature + scroll reveals
+- `images/projects/` — case-study screenshots (3 live captures + 5 from the old site's archive)
 
 ## The signature
 
